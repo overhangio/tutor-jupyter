@@ -9,7 +9,7 @@ authors = [
   { email = "hello@edly.io" }
 ]
 maintainers = [
-  { name = "Abdu-Muqadim" },
+  { name = "Abdul Muqadim" },
   { email = "abdul.muqadim@arbisoft.com" }
 ]
 description = "Jupyter Notebook plugin for Tutor"
